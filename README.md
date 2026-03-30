@@ -1,5 +1,5 @@
 # metar_bot — Bot de METAR/TAF para Telegram
-Região de Curitiba | MX Linux | Netbook
+Região de Curitiba
 
 ---
 
