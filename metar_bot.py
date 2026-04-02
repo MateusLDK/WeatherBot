@@ -174,7 +174,7 @@ def hora_metar(metar: dict) -> str:
     obs = metar.get("obsTime", "")
     if obs:
         try:
-            dt = datetime.fromisoformat(obs.replace("Z", "+00:00"))
+            dt = datetime.fromtimestamp(obs, tz=timezone(timedelta(hours=-3)))
             return dt.strftime("%H:%M UTC")
         except Exception:
             pass
@@ -615,4 +615,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    cmd_checar()
